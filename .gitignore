@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.log
+.env
+pvkey.txt
+address.txt
+*.tsbuildinfo
+

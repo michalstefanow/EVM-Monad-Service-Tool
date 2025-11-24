@@ -1,0 +1,35 @@
+{
+  "name": "monad-testnet-bot",
+  "version": "1.0.0",
+  "description": "TypeScript bot for automating various DeFi operations on Monad Testnet",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "dev": "ts-node src/main.ts",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "monad",
+    "testnet",
+    "defi",
+    "automation",
+    "web3"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ethers": "^6.9.0",
+    "inquirer": "^9.2.12",
+    "chalk": "^4.1.2",
+    "axios": "^1.6.2",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.5",
+    "@types/inquirer": "^9.0.7",
+    "typescript": "^5.3.3",
+    "ts-node": "^10.9.2"
+  }
+}
+
